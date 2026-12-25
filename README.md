@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hello there, I'm LuckyMocha41 🧩
 
-<!--
-**LuckyMocha41/LuckyMocha41** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ML engineer. Weekend hacker.
 
-Here are some ideas to get you started:
+**What are you working on right now?**
+Exploring Python; Learning Scala and Bash; Building a parser for an obscure format.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What are you interested in?**
+Mostly testing, automation and APIs.
+
+**What do you do?**
+I'm a ML engineer. Small tools, big plans. Based in Raleigh, NC.
+
+**Which languages do you speak?**
+Speaks Ukrainian.
